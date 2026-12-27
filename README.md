@@ -14,6 +14,10 @@ I led a team of five. We integrated a vehicle-mounted vision system with a manag
 
 In my [standalone Python experiment](https://github.com/HaltZero/street-inspection-lab/blob/main/inspection.py) with synthetic data, two streets [swap places in the rankings](https://github.com/HaltZero/street-inspection-lab/blob/main/test_inspection.py) if I count missed visits (`None`) as inspections with zero findings (`0`).
 
+### [Zheye · 折页](https://github.com/HaltZero/Zheye)
+
+I built this native macOS app to study offline. I turn PDF excerpts and screenshots into flashcards, hide the solutions, and print a [practice exam](https://github.com/HaltZero/Zheye/blob/main/docs/sample-exam.pdf) from the cards I miss. [OCR once read `x²` as `X`](https://github.com/HaltZero/Zheye/blob/main/docs/README.en.md), so I keep the original images on the cards and printouts.
+
 ### [Zhisuda · 职速达](https://github.com/HaltZero/zhisuda-showcase)
 
 In [Zhisuda](https://zhisuda.zhijingplatform.top/), you can review AI suggestions alongside your résumé. I used a fictional draft in a [standalone Python demo](https://github.com/HaltZero/zhisuda-showcase/blob/main/stale_suggestion_demo.py) to [test](https://github.com/HaltZero/zhisuda-showcase/blob/main/test_stale_suggestion_demo.py) that an old suggestion can’t overwrite a newer edit. [Changelog](https://zhisuda.zhijingplatform.top/changelog/)
