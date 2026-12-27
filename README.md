@@ -10,11 +10,11 @@ I used [the same cave mesh](https://github.com/HaltZero/huilan-dive/blob/main/sr
 
 ### [Smart Road Guardian · 智环卫士](https://github.com/HaltZero/street-inspection-lab)
 
-I led a five-person team integrating our van’s vision system with the dispatch dashboard and the field crew’s app. In my [Python example with synthetic data](https://github.com/HaltZero/street-inspection-lab/blob/main/inspection.py), counting two missed visits as zeros makes a street look cleaner. The average drops from 3 to 1.5, [reversing the ranking](https://github.com/HaltZero/street-inspection-lab/blob/main/test_inspection.py).
+I led a five-person team integrating the van’s vision system, dispatch dashboard, and field crew’s app. In my [Python example](https://github.com/HaltZero/street-inspection-lab/blob/main/inspection.py) with synthetic data, counting two missed visits as zeros makes a street look cleaner. The mean falls from 3 to 1.5 and [the ranking flips](https://github.com/HaltZero/street-inspection-lab/blob/main/test_inspection.py).
 
 ### [Zheye · 折页](https://github.com/HaltZero/Zheye)
 
-I could follow every step of a worked example and still get stuck on the first line with the answer covered. With Zheye on macOS, I clip problems from PDFs, hide the solutions, and print [a practice exam](https://github.com/HaltZero/Zheye/blob/main/docs/sample-exam.pdf) from the ones I miss. I kept the original images after [OCR read `x²` as `X`](https://github.com/HaltZero/Zheye/blob/main/docs/README.en.md).
+I could follow every step of a worked example and still get stuck on the first line with the answer covered. On macOS, I clip PDF problems, hide answers, and print [a practice test](https://github.com/HaltZero/Zheye/blob/main/docs/sample-exam.pdf) from the ones I miss. [OCR read `x²` as `X`](https://github.com/HaltZero/Zheye/blob/main/docs/README.en.md), so I keep the original images.
 
 ### [Huawai · 画外](https://github.com/HaltZero/huawai-blender)
 
