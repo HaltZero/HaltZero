@@ -2,26 +2,30 @@
 
 ### [Springline · 回澜](https://github.com/HaltZero/huilan-dive)
 
-I made this first-person cave diving game with Three.js. You can [play online](https://huilan-dive.pages.dev/) solo or with friends.
+[Dive in your browser](https://huilan-dive.pages.dev/). Follow the line to the red survey box, then bring it back to the surface.
 
-I didn’t want divers bumping into invisible walls, so I used [the same cave mesh](https://github.com/HaltZero/huilan-dive/blob/main/src/geometry.js) for rendering and collision detection.
+I used [the same cave mesh](https://github.com/HaltZero/huilan-dive/blob/main/src/geometry.js) for rendering and collision detection in Three.js so you can swim right up to the rock.
 
-v2.8.1 · [93 standard tests and 19 multiplayer tests](https://github.com/HaltZero/huilan-dive/blob/main/README.en.md#run-and-verify) · [114 simulated route replays](https://github.com/HaltZero/huilan-dive/blob/main/docs/verification.json)
+[Game tests](https://github.com/HaltZero/huilan-dive/blob/main/README.en.md#run-and-verify) · [Simulated route replays](https://github.com/HaltZero/huilan-dive/blob/main/docs/verification.json)
 
 ### [Smart Road Guardian · 智环卫士](https://github.com/HaltZero/street-inspection-lab)
 
-I led a team of five. We integrated a vehicle-mounted vision system with a management portal and an app for field crews.
-
-In my [standalone Python experiment](https://github.com/HaltZero/street-inspection-lab/blob/main/inspection.py) with synthetic data, two streets [swap places in the rankings](https://github.com/HaltZero/street-inspection-lab/blob/main/test_inspection.py) if I count missed visits (`None`) as inspections with zero findings (`0`).
+I led a five-person team integrating our van’s vision system with the dispatch dashboard and the field crew’s app. In my [Python example with synthetic data](https://github.com/HaltZero/street-inspection-lab/blob/main/inspection.py), counting two missed visits as zeros makes a street look cleaner. The average drops from 3 to 1.5, [reversing the ranking](https://github.com/HaltZero/street-inspection-lab/blob/main/test_inspection.py).
 
 ### [Zheye · 折页](https://github.com/HaltZero/Zheye)
 
-I built this native macOS app to study offline. I turn PDF excerpts and screenshots into flashcards, hide the solutions, and print a [practice exam](https://github.com/HaltZero/Zheye/blob/main/docs/sample-exam.pdf) from the cards I miss. [OCR once read `x²` as `X`](https://github.com/HaltZero/Zheye/blob/main/docs/README.en.md), so I keep the original images on the cards and printouts.
+I could follow every step of a worked example and still get stuck on the first line with the answer covered. With Zheye on macOS, I clip problems from PDFs, hide the solutions, and print [a practice exam](https://github.com/HaltZero/Zheye/blob/main/docs/sample-exam.pdf) from the ones I miss. I kept the original images after [OCR read `x²` as `X`](https://github.com/HaltZero/Zheye/blob/main/docs/README.en.md).
+
+### [Huawai · 画外](https://github.com/HaltZero/huawai-blender)
+
+At 0:12, a sheet of paper turns edge-on. At 6:47, it’s the solar system.
+
+[My seven-minute Blender short on Douyin](https://www.douyin.com/video/7720285925263166771) is an unofficial fan film inspired by *Death’s End*. This [Python example](https://github.com/HaltZero/huawai-blender/blob/main/optics.py) shows why I mask stars before adding bloom. Reverse the order and a hidden star [leaves a blue halo](https://github.com/HaltZero/huawai-blender/blob/main/assets/occlusion.png).
 
 ### [Zhisuda · 职速达](https://github.com/HaltZero/zhisuda-showcase)
 
-In [Zhisuda](https://zhisuda.zhijingplatform.top/), you can review AI suggestions alongside your résumé. I used a fictional draft in a [standalone Python demo](https://github.com/HaltZero/zhisuda-showcase/blob/main/stale_suggestion_demo.py) to [test](https://github.com/HaltZero/zhisuda-showcase/blob/main/test_stale_suggestion_demo.py) that an old suggestion can’t overwrite a newer edit. [Changelog](https://zhisuda.zhijingplatform.top/changelog/)
+What if you edit your résumé while [Zhisuda](https://zhisuda.zhijingplatform.top/) waits for an AI suggestion? I used a [fictional draft](https://github.com/HaltZero/zhisuda-showcase/blob/main/stale_suggestion_demo.py) to [test](https://github.com/HaltZero/zhisuda-showcase/blob/main/test_stale_suggestion_demo.py) that a late reply can’t overwrite your changes. [Release notes](https://zhisuda.zhijingplatform.top/changelog/)
 
 ### [Campus Office Automation · 高校办公自动化系统](https://github.com/HaltZero/campus-office-automation-showcase)
 
-For this database course project, I shared [sanitized attachment test cases](https://github.com/HaltZero/campus-office-automation-showcase/blob/main/docs/attachment-test-cases.md). My [standalone SQLite demo](https://github.com/HaltZero/campus-office-automation-showcase/blob/main/supply_claim_demo.py) and [tests](https://github.com/HaltZero/campus-office-automation-showcase/blob/main/test_supply_claim_demo.py) show how to retry a supply request without deducting stock twice.
+A supply request goes through, but the confirmation gets lost. My [SQLite example](https://github.com/HaltZero/campus-office-automation-showcase/blob/main/supply_claim_demo.py) and [tests](https://github.com/HaltZero/campus-office-automation-showcase/blob/main/test_supply_claim_demo.py) show how to retry without deducting stock twice. I also documented [attachment access cases](https://github.com/HaltZero/campus-office-automation-showcase/blob/main/docs/attachment-test-cases.md) for this database course project.
