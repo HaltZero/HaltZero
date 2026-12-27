@@ -49,3 +49,7 @@ Compare Snapchat Memories exports, spot missing photos, videos, and overlays, an
 ### [Campus Office Automation · 高校办公自动化系统](https://github.com/HaltZero/campus-office-automation-showcase)
 
 Campus staff circulate documents, track who has read and signed for each one, and book meeting rooms.
+
+## Contact · 合作联系
+
+For project inquiries and collaboration: [jason.haozhe.yuan@gmail.com](mailto:jason.haozhe.yuan@gmail.com).
