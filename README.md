@@ -41,6 +41,11 @@ In this seven-minute Blender fan film based on Liu Cixin’s *Death’s End*, Lu
 Students tailor résumés to job descriptions and practice interviews with AI feedback on the web or Windows.<br>
 [Website](https://zhisuda.zhijingplatform.top/) · [Web workspace](https://zhisuda.zhijingplatform.top/app/)
 
+### [Mendroll · 回忆补档](https://github.com/HaltZero/snapchat-memories-export-checker)
+
+Compare Snapchat Memories exports, spot missing photos, videos, and overlays, and save a CSV report. Your files stay in your browser.<br>
+[Try the free checker](https://mendroll.prettylace32.chatgpt.site/?from=github) · [Sample report](https://github.com/HaltZero/snapchat-memories-export-checker/blob/main/checker-report.png)
+
 ### [Campus Office Automation · 高校办公自动化系统](https://github.com/HaltZero/campus-office-automation-showcase)
 
 Campus staff circulate documents, track who has read and signed for each one, and book meeting rooms.
