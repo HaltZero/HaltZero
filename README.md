@@ -39,7 +39,7 @@ In this seven-minute Blender fan film based on Liu Cixin’s *Death’s End*, Lu
 ### [Zhisuda · 职速达](https://github.com/HaltZero/zhisuda-showcase)
 
 Students tailor résumés to job descriptions and practice interviews with AI feedback on the web or Windows.<br>
-[Website](https://zhisuda.zhijingplatform.top/) · [Web workspace](https://zhisuda.zhijingplatform.top/app/)
+[Website](https://zhisuda.zhijingplatform.top/) · [Web workspace](https://zhisuda.zhijingplatform.top/app/) · [Try three résumé edits](https://zhisuda-skills.prettylace32.chatgpt.site/?lang=en&from=github-profile) · [Job search skills](https://github.com/HaltZero/zhisuda-showcase#job-search-skills)
 
 ### [Mendroll · 回忆补档](https://github.com/HaltZero/snapchat-memories-export-checker)
 
